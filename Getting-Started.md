@@ -1,6 +1,6 @@
 ## 1. Install Dependencies
 
-See [dependencies](./dependencies.md)
+See [dependencies](./Dependencies).
 
 ## 3. Build the application
 
