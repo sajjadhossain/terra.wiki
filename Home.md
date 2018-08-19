@@ -26,9 +26,9 @@ Then we create a `VagrantFile` that copies over our `/public` directory to our s
 
 ### What are the benefits
 
-1. **Continuous Delivery**: Vagrant maintains a development environment, as well as pushed and manages our code!
-2. **Continuous Integration**: CircleCI lets us use some really neat WebHooks that run a build and test in our Vagrant, every time we push to master.
-3. **Great structure for a tested React App**: Using CypressIO, JEST and Gatsby, we piece together a test SPA portfolio, in BDD fashion.
+1. **Continuous Delivery**: Vagrant maintains a development environment, as well as pushes and manages our code!
+2. **Continuous Integration**: CircleCI lets us use some really neat WebHooks that build and test our Vagrant, every time we want it to.
+3. **Great structure for a tested React App**: Using CypressIO, JEST and Gatsby, we piece together a well-tested portfolio SPA, in BDD fashion.
 
 ### Install Dependencies
 
