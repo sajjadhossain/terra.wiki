@@ -35,6 +35,6 @@ Then we create a `VagrantFile` that copies over our `/public` directory to our s
 
 See [dependencies](./wiki/dependencies.md)
 
-### Getting Dtarted
+### Getting Started
 
 See [getting started](./wiki/getting-started.md)
