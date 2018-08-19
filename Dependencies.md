@@ -6,6 +6,10 @@ Go to [downloads](https://www.vagrantup.com/downloads.html).
 
 Go to [downloads](https://www.virtualbox.org/).
 
-## Install NodeJS
+## 3. Install NodeJS
 
 Go to [downloads](https://nodejs.org/en/download/).
+
+## Next: Getting started with your VM
+
+See [getting started](./Getting-Started).
