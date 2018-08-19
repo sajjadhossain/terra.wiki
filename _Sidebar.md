@@ -1,3 +1,3 @@
 ### [Terra](./home)
 ### [Dependencies](./Dependencies)
-### [Getting Stared](./Getting-Stared)
+### [Getting Stared](./Getting-Started)
