@@ -33,8 +33,8 @@ Then we create a `VagrantFile` that copies over our `/public` directory to our s
 
 ### Install Dependencies
 
-See [dependencies](./dependencies.md)
+See [dependencies](./Dependencies)
 
 ### Getting Started
 
-See [getting started](./getting-started.md)
+See [getting started](./Getting-Started)
