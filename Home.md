@@ -14,7 +14,7 @@ This project will serve as a Vagrant box for my portfolio, a GatsbyJS blog, to b
 
 ### What is it
 
-In a nutshell, it is a VagrantFile, in addition, a shell script and an Ngnix configuration. It's a box that can be used to automate deployments to ANY environment. It is currently provisioned to deploy to a Linode (Nanode) box.
+Stripped down, it's a VagrantFile, a shell script and an Ngnix configuration. It's a box that can be used to automate deployments to *ANY* environment. It is currently provisioned to deploy to a Linode (Nanode).
 
 Gatsby offers other deployment options, none of them really work quite like Vagrant for me.
 
